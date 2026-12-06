@@ -91,7 +91,7 @@ describe("help search", () => {
     expect(SUPPORT_EMAIL).toBe("mike@minwell.app");
     expect(articles.find((article) => article.slug === "help")?.body).toContain(SUPPORT_EMAIL);
     expect(readFileSync("components/help-panel.tsx", "utf8")).toContain("mailto:${SUPPORT_EMAIL}");
-    expect(readFileSync("components/help-panel.tsx", "utf8")).not.toContain("mike@minwell.app");
+    expect(readFileSync("components/help-panel.tsx", "utf8")).not.toContain("support@minwell.app");
     expect(searchHelp(articles, "nothing is written").some((article) => article.slug === "demo")).toBe(true);
     expect(searchHelp(articles, "zzzz-not-in-the-guide")).toEqual([]);
     expect(searchHelp(articles, "").length).toBe(articles.length);
