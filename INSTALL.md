@@ -1,6 +1,6 @@
 # Install
 
-Self-hosting steps for the Security Service Catalog Builder. Source available under [PolyForm Noncommercial 1.0.0](LICENSE). Personal, educational, research, and nonprofit use is free. Commercial use needs a separate license.
+Self-hosting steps for the Security Service Catalog Builder. Source available under [PolyForm Noncommercial 1.0.0](LICENSE). Personal, educational, research, and nonprofit use is free. Commercial use needs a separate license. For commercial licensing, contact mikeminwell2002@protonmail.com.
 
 These steps change a database or a host only when you apply them there.
 

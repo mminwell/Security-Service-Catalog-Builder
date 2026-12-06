@@ -52,4 +52,4 @@ Next.js, React, and Supabase (Postgres and Auth).
 
 ## License
 
-Source available under [PolyForm Noncommercial 1.0.0](LICENSE). Personal, educational, research, and nonprofit use is free. Commercial use needs a separate license.
+Source available under [PolyForm Noncommercial 1.0.0](LICENSE). Personal, educational, research, and nonprofit use is free. Commercial use needs a separate license. For commercial licensing, contact mikeminwell2002@protonmail.com.
