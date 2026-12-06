@@ -1,6 +1,6 @@
 import { isDemoPath, stripDemoPrefix } from "@/lib/demo/paths";
 
-export const SUPPORT_EMAIL = "mikeminwell2002@protonmail.com";
+export const SUPPORT_EMAIL = "mike@minwell.app";
 
 export type HelpArticle = {
   slug: string;

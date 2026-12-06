@@ -88,7 +88,7 @@ describe("help search", () => {
     expect(searchHelp(articles, "too many attempts").some((article) => article.slug === "sign-in")).toBe(true);
     expect(searchHelp(articles, "danger zone").some((article) => article.slug === "workspace")).toBe(true);
     expect(searchHelp(articles, "contact support").some((article) => article.slug === "help")).toBe(true);
-    expect(SUPPORT_EMAIL).toBe("mikeminwell2002@protonmail.com");
+    expect(SUPPORT_EMAIL).toBe("mike@minwell.app");
     expect(articles.find((article) => article.slug === "help")?.body).toContain(SUPPORT_EMAIL);
     expect(readFileSync("components/help-panel.tsx", "utf8")).toContain("mailto:${SUPPORT_EMAIL}");
     expect(readFileSync("components/help-panel.tsx", "utf8")).not.toContain("support@minwell.app");
