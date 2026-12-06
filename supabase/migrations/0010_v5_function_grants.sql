@@ -1,14 +1,8 @@
 -- Security Service Catalog Builder — V5 function grants.
 -- Repeatable. Apply after 0009_v5_auth_invites.sql. This file has no credentials.
 --
--- Postgres grants EXECUTE to PUBLIC on every new function. Supabase also grants
--- it to anon and authenticated. That exposed SECURITY DEFINER functions,
--- including write_audit, on /rest/v1/rpc.
---
--- authenticated keeps EXECUTE on the RPCs the app calls and on the three
--- helpers that RLS policies invoke as the querying role. Trigger functions and
--- helpers that are only called from other SECURITY DEFINER functions are not
--- API endpoints. A trigger still fires without the table writer holding EXECUTE.
+-- Drops the default EXECUTE grant. authenticated keeps EXECUTE on the RPCs the
+-- app calls and on the helpers policies invoke as the querying role.
 
 alter default privileges in schema public revoke execute on functions from public, anon;
 

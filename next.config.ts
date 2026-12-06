@@ -1,8 +1,7 @@
 import type { NextConfig } from "next";
 
 // The content security policy is set per request in proxy.ts so it can carry a nonce.
-// These headers stay here so static files get them too. Do not add the HSTS preload
-// token: the app stays on vercel.app until it has a custom domain.
+// These headers stay here so static files get them too.
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },

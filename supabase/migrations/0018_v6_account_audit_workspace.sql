@@ -1,5 +1,5 @@
--- Security Service Catalog Builder — placeholder workspace names, audit gaps,
--- and site-admin workspace transfer and deletion.
+-- Security Service Catalog Builder — placeholder workspace names,
+-- account and workspace audit rows, and site-admin transfer and deletion.
 -- Apply after 0017_v6_rate_limits.sql. This file has no credentials.
 -- Idempotent. It does not drop tables or columns, and it does not delete
 -- existing catalog rows. New columns are filled only when they are still null.
